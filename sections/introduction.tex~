@@ -1,0 +1,49 @@
+\section{Introduction}
+\subsection{Background}
+\begin{frame}{Background}
+    \framesubtitle{Why Study Diffusion?}
+    Diffusion in Liquid Metals:
+\begin{itemize}
+  \item The net movement of particles from higher to lower concentration due to gradient in the Gibbs Free Energy.
+  \item Governs key phenomena: nucleation, (crystal) growth and solidification.
+  \item Crucial for glass formation and alloy design.
+  \item Order of magnitude 2--3 higher than solids.
+  \item Experimental study: challenging and costly.
+  \item Alternative: Theoretical and Computational Approach.
+\end{itemize}
+\end{frame}
+\subsection{Motivation}
+\begin{frame}
+    \frametitle{Motivation}
+    \framesubtitle{Linear Trajectory: Microscopic Picture of Diffusion}
+    Ichikawa et al.: Pairwise Additive Interaction Potential~\footfullcite{ichikawa1969}:
+    \begin{equation}
+        u(r) = {u_H}(r) + {u_S(r)}
+    \end{equation}
+    Linear Trajectory Theory (LT):
+    \begin{itemize}
+        \item Explains the microscopic picture of diffusion.
+        \item Has not been explored for 3$d$ transition metals.
+        \item Manna et al. successfully applied to liquid less simple metals~\footfullcite{manna2023}.
+    \end{itemize}
+\end{frame}
+\begin{frame}
+    \frametitle{Theory \& Simulation}
+    \framesubtitle{Theoretical Modeling and Molecular Dynamics}
+    \begin{itemize}
+        \item Interionic interactions determine diffusion.
+        \item $s-d$ hybridization affects 3$d$ transition metals.
+        \item Bretonnet--Silbert pseudopotential incorporates $s-d$ effects by design~\textsuperscript{[}\footfullcite{Bretonnet1992}\textsuperscript{]}.
+        \item Finnis--Sinclair Embedded Atom Method specifically created for transition metals~\textsuperscript{[}\footfullcite{ahmed2002}\textsuperscript{, }\footfullcite{BHUIYAN199945}\textsuperscript{, }\footfullcite{eamfs1984}\textsuperscript{]}.
+        \item LWCA is successful for 3$d$ transition metals~\textsuperscript{[}\footfullcite{GOSH20125527}\textsuperscript{, }\footfullcite{GOSH2013127}\textsuperscript{]}.
+    \end{itemize}
+\end{frame}
+\subsection{Methodology}
+\begin{frame}{Methodology}
+    \begin{figure}[H]
+        \centering
+        \def\svgwidth{0.7\linewidth}
+        \includegraphics[scale=0.65]{data/introduction/flow_chart.pdf}
+        \vspace{1em}
+    \end{figure}
+\end{frame}

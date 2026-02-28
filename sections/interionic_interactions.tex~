@@ -1,0 +1,178 @@
+\section{Interionic Interaction}
+\subsection{Bretonnet and Silbert Pseudopotential}
+\begin{frame}
+    \frametitle{BS Potential}
+    \framesubtitle{Bretonnet and Silbert Pseudopotential Formalism for 3$d$ Transition Metals}
+    \relsize{-2}
+    Bare Potential given by:
+    \vspace{-1.5em}
+    \begin{equation}
+    w(r) = \begin{cases}
+    \displaystyle\sum_{n=1}^{2}\;B_n \exp\left(-\frac{r}{na}\right) & \text{for } r < R_c \\
+                    -\frac{Z_se^2}{r} & \text{for } r > R_c
+    \end{cases}
+    \end{equation}
+    Effective Pair Potential:
+    \begin{equation}
+        u_{\textrm{eff}}(r) = \frac{e^2}{r} Z_s^2  \left( 1 - \frac{2}{\pi} \int \sin(qr) \frac{F_N(q)}{q} \, dq \right)
+    \end{equation}
+    The normalized energy wave number characteristic, ${F_N}(q)$, has the expression:
+    \begin{equation}
+        \label{eq:normalized_energy_wavenumber}    
+        F_N(q) = \left( \frac{q^2}{4 \pi Z_s e^2} \frac{V}{N} \right)^2 {{w_0}^2}(q) \left[\frac{1}{1 - G(q)}\right] \left[ 1 - \frac{1}{\varepsilon(q)} \right] 
+    \end{equation}
+    Where, $G(q)$ is the Local Field Function and $\varepsilon(q)$ is the dielectric screening function.
+\end{frame}
+\begin{frame}
+    \frametitle{Interionic Interactions}
+    \framesubtitle {Local Field Functions }
+    \relsize{-5}
+    \begin{columns}
+        \column{0.39\textwidth}
+    \begin{block}{Vashishta--Singwi LFF}
+        \vspace{-2em}
+        \begin{equation}
+            G_{\rm VS}(Q) = A_{\rm VS} \left\{1-\exp \left(-{B_{\rm VS}} {Q}^2\right)\right\}
+        \end{equation}
+        \vspace{-2em}
+    \end{block}
+    \begin{block}{Taylor LFF}
+        \vspace{-2em}
+            \begin{equation}
+                G_{\rm RT}(Q)=\frac{Q^2}{4}\left[ 1+\frac{0.01534}{\pi q_{{}_F}^2} \right]
+            \end{equation}
+        \vspace{-2em}
+    \end{block}
+    \begin{block}{Sarkar LFF}
+        \vspace{-2em}
+        \begin{equation}
+            G_{\rm SK}(Q) = A_{\rm SK} \nonumber
+        \end{equation}
+        \vspace{-4em}
+        \begin{equation}
+            - A_{\rm SK} \left[1+B_{\rm SK}{Q^4}\right]\exp\left(-C_{\rm SK}{Q^2}\right)
+        \end{equation}
+        \vspace{-2em}
+    \end{block}
+        \column{0.59\textwidth}
+    \begin{block}{Ichimaru--Utsumi LFF}
+        \begin{equation}
+            G_{\rm IU}(Q) = A_{\rm IU}Q^4 + B_{\rm IU}Q^2 + C_{\rm IU} \nonumber
+        \end{equation}
+        \vspace{-3em}
+        \begin{equation}
+                + \left[A_{\rm IU}Q^4 + \left(B_{\rm IU} + \frac{8A_{\rm IU}}{3}\right)Q^2 - C_{\rm IU}\right] \left[\frac{4 - Q^2}{4Q} \ln\left|\frac{2 + Q}{2 - Q}\right|\right]
+        \end{equation}
+    \end{block}
+    \begin{block}{Farid LFF}
+        \begin{equation}
+            G_{\rm FD}(Q) = A_{\rm FD} Q^4 + B_{\rm FD} Q^2 + C_{\rm FD} \nonumber
+        \end{equation}
+        \vspace{-3em}
+        \begin{equation}
+                            + [ A_{\rm FD} Q^4 + D_{\rm FD} Q^2 - C_{\rm FD}] \Bigl[ \frac{4-Q^2}{4Q} \ln \Bigl| \frac{2+Q}{2-Q} \Bigr| \Bigr]
+        \end{equation}
+    \end{block}
+    \end{columns}
+\end{frame}
+\begin{frame}
+    \frametitle{Effective Interionic Potential}
+    \framesubtitle{Effective Bretonnet--Silbert Potential for 3$d$ Transition Metals (Cu and V)}
+    \begin{figure}
+        \captionsetup{font=scriptsize}
+        \centering
+        \hspace{-2.5em}
+        \begin{subfigure}[b]{0.4\textwidth}
+            \includegraphics[scale=0.70]{data/interionic_interaction/vr.Cu.color.pdf}
+            \caption{Cu}
+        \end{subfigure}
+        \hspace{2em}
+        \begin{subfigure}[b]{0.4\textwidth}
+            \includegraphics[scale=0.70]{data/interionic_interaction/vr.V.color.pdf}
+            \caption{V}
+        \end{subfigure}
+        \vspace{-0.5em}
+        \caption{Illustration of the effective pair potential in real space.}
+    \end{figure}
+\end{frame}
+\begin{frame}
+    \frametitle{Effective Interionic Potential}
+    \framesubtitle{Effective Pair Potential: Key Takeaways}
+    \begin{itemize}
+        \item Principal Minimum of FD-LFF is at the leftmost  position.
+        \item Principal Minimum of VS-LFF is at the rightmost position.
+        \item FD-LFF has the deepest principal minimum.
+        \item SK-LFF has the shallowest principal minimum, except for V, where RT-LFF has the shallowest minimum.
+    \end{itemize}
+\end{frame}
+\begin{frame}
+    \frametitle{Effective Interionic Potential}
+    \framesubtitle{BS Potential Screened Formed Factor}
+    \begin{figure}
+        \captionsetup{font=scriptsize}
+        \centering
+        \hspace{-2.5em}
+        \begin{subfigure}[b]{0.4\textwidth}
+            \includegraphics[scale=0.70]{data/interionic_interaction/vq.Fe.color.pdf}
+            \caption{Fe}
+        \end{subfigure}
+        \hspace{2em}
+        \begin{subfigure}[b]{0.4\textwidth}
+            \includegraphics[scale=0.70]{data/interionic_interaction/vq.V.color.pdf}
+            \caption{V}
+        \end{subfigure}
+        \vspace{-0.5em}
+        \caption{Variation of the screened formed factor.}
+    \end{figure}
+\end{frame}
+\begin{frame}
+    \frametitle{Effective Interionic Potential}
+    \framesubtitle{Screened Formed Factor: Key Takeaways}
+    \begin{itemize}
+        \item Almost no interaction in tail (high $q$) region due to heavy screening.
+        \item SK-LFF has the highest peak except for V, Ni and Cu where RT-LFF has highest peak.
+        \item FD-LFF has lowest peak.
+    \end{itemize}
+\end{frame}
+\subsection{Finnis and Sinclair Embedded Atom Method}
+\begin{frame}
+    \frametitle{Embedded Atom Method}
+    \framesubtitle{Finnis and Sinclair Embedded Atom Method}
+    Total energy of an assembly of atoms in Finnis and Sinclair (FS) formulation:
+    \vspace{-0.5em}
+    \begin{equation}
+        E = -A \sum_{i} f(\rho_{i}) + \frac{1}{2}\sum_{ij} V(r_{ij})
+    \end{equation}
+    $f(\rho)$ has the form:
+    \vspace{-0.5em}
+    \begin{equation}
+        f(\rho) = \sqrt{\rho}
+    \end{equation}
+    The local electron density, $\rho_i$:
+    \begin{equation}
+        \rho_{i} = \sum_{j} \phi(r_{ij})
+    \end{equation}
+    Where, $\phi(r_{ij})$ is the atomic charge density at distance $r_{ij}$ from the nucleus.
+\end{frame}
+\begin{frame}
+    \frametitle{Embedded Atom Method}
+    \framesubtitle{Finnis and Sinclair Embedded Atom Method}
+    The first-order approximation of \( f(\rho) \) yields the effective pair potential:
+    \begin{equation}
+        u_{\text{eff}}(r) = V_{ij} - 2 f(\rho) \phi(r)
+    \end{equation}
+\end{frame}
+\subsection{Modified Embedded Atom Method}
+\begin{frame}
+    \frametitle{Modified Embedded Atom Method}
+    MEAM is an enhanced EAM model which accounts for the orientation of the bonds.
+    The average electron density has the form,
+    \begin{equation}
+        \bar{\rho_i} = {\rho_i}^{(0)} G(\Gamma)
+    \end{equation}
+    Screening at an acceptable range due to many body interactions, has the following form: 
+    \begin{equation}
+        S_{ik} = \prod_{j \ne i,k} S_{ijk}
+    \end{equation}
+    Which determines the extent of screening of atoms at sites $i$ and $j$ by an atom at site $k$
+\end{frame}

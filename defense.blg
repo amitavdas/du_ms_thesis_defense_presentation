@@ -1,0 +1,17 @@
+[0] Config.pm:308> INFO - This is Biber 2.20
+[0] Config.pm:311> INFO - Logfile is 'defense.blg'
+[96] biber:340> INFO - === Wed Oct 22, 2025, 00:19:23
+[113] Biber.pm:420> INFO - Reading 'defense.bcf'
+[198] Biber.pm:994> INFO - Found 22 citekeys in bib section 0
+[217] Biber.pm:4463> INFO - Processing section 0
+[232] Biber.pm:4654> INFO - Looking for bibtex file 'references.bib' for section 0
+[241] bibtex.pm:1713> INFO - LaTeX decoding ...
+[455] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[739] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[739] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[739] Biber.pm:4283> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
+[739] Biber.pm:4289> INFO - No sort tailoring available for locale 'en-US'
+[762] bbl.pm:676> INFO - Writing 'defense.bbl' with encoding 'UTF-8'
+[776] bbl.pm:779> INFO - Output to defense.bbl
+[786] Biber.pm:131> WARN - legacy month field 'May' in entry 'ashcroft1966' is not an integer - this will probably not sort properly.
+[786] Biber.pm:133> INFO - WARNINGS: 1

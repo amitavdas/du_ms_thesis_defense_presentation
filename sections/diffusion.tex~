@@ -1,0 +1,139 @@
+\section{Diffusion}
+\subsection{Linear Trajectory Theory}
+\begin{frame}
+    \frametitle{Diffusion}
+    \framesubtitle{Linear Trajectory Theory}
+    LT distinguishes neighbouring atom interactions as follows:
+    \begin{columns}
+        \relsize{-3}
+        \column{0.39\textwidth}
+        \begin{block}{Einstein Relation}
+            \vspace{-2em}
+            \begin{eqnarray}
+                D_{LT} &=& \frac{k_BT}{\zeta} \\
+                \zeta &=& \zeta_H + \zeta_S + \zeta_{SH}
+            \end{eqnarray}
+            \vspace{-2em}
+        \end{block}
+        \begin{block}{Hard-Core Interaction}
+            \vspace{-2em}
+            \begin{equation}
+                \zeta_H = \frac{8}{3}n\sigma^2(\pi M k_B T)^\frac{1}{2}g(\sigma)
+            \end{equation}
+            \vspace{-2em}
+        \end{block}
+        \column{0.59\textwidth}
+        \begin{block}{Soft Interaction}
+            \vspace{-2em}
+            \begin{equation}
+                \zeta_S = -\frac{n}{12\pi^2}\left(\frac{\pi M}{k_BT}\right)^\frac{1}{2}\int_0^\infty q^3v_S(q)h(q)dq
+            \end{equation}
+            \vspace{-2em}
+        \end{block}
+        \begin{block}{Mixed Interaction}
+            \vspace{-2em}
+            \begin{equation}
+                \zeta_{SH} = -\frac{1}{3}ng(\sigma)\left(\frac{M}{\pi k_BT}\right)^\frac{1}{2}\int_0^\infty[q\cos(q\sigma)-\sin(q\sigma)]v_S(q)dq
+            \end{equation}
+            \vspace{-2em}
+        \end{block}
+    \end{columns}
+\end{frame}
+\subsection{Microscopic Insights}
+\begin{frame}
+    \frametitle{Diffusion}
+    \framesubtitle{Microscopic Insights: Visual Trends in Theoretical Friction Coefficients}
+    \vspace{-1em}
+    \centering
+    \begin{figure}
+        \includegraphics[scale=1]{data/fc.pdf}
+        \caption{Friction Coefficient Variations}
+    \end{figure}
+\end{frame}
+\begin{frame}
+    \frametitle{Diffusion}
+    \framesubtitle{Microscopic Insights: Key Takeaways}
+    \begin{itemize}
+        \item Hard-core interactions dominates other interactions (except for Cu).
+        \item V has the strongest hard-core interactions.
+        \item Farid LFF exhibits weak hard core interaction, for most of the metals. 
+        \item Mixed interaction is weaker than soft interaction, for most metals.
+        \item Soft and mixed interactions increase towards Cu, while hard-core decrease.
+        \item Cu has the strongest soft and mixed interactions.
+        \item V and Ti have the weakest soft and mixed interactions.
+
+    \end{itemize}
+\end{frame}
+\subsection{Mean Squared Displacement}
+\begin{frame}
+    \frametitle{Diffusion}
+    \framesubtitle{Mean Squared Displacement (MSD)} 
+    \begin{columns}
+        \column{0.39\textwidth}
+        { \relsize{-1}
+        Long time limit of MSD curve yields diffusion: % 2nd edition page number 293
+        \begin{equation}
+            D = \lim_{t \to \infty} \frac{\langle |\Delta \bm{r}_i(t)|^2 \rangle}{6t}.
+        \end{equation}
+        Here $\langle |\Delta \bm{r}_i(t)|^2 \rangle$ is MSD.
+        }
+        \column{0.59\textwidth}
+        \vspace{-1.5em}
+        \begin{figure}
+            \includegraphics[scale=0.8]{data/diffusion/msd.pdf}
+            \caption{MSD Curve}
+        \end{figure}
+    \end{columns}
+\end{frame}
+\begin{frame}
+    \frametitle{Diffusion}
+    \framesubtitle{MSD Curve: Key Takeaways}
+    \begin{itemize}
+        \item Curve with steeper slope has higher diffusion.
+        \item V has shows grater diffusion than others.
+        \item Mn shows the least diffusion. 
+    \end{itemize}
+\end{frame}
+\subsection{Diffusion Trend}
+\begin{frame}
+    \frametitle{Diffusion}
+    \framesubtitle{Diffusion Trend} 
+    \centering
+    \begin{figure}
+        \includegraphics[scale=1]{data/dc.pdf}
+        \caption{Friction Coefficient Variations}
+    \end{figure}
+\end{frame}
+\begin{frame}
+    \frametitle{Diffusion}
+    \framesubtitle{Diffusion Trend: Key Takeaways}
+    \begin{itemize}
+        \item FD-LFF overestimates $D$ for most metals.
+        \item RT \& IU LFF works well among theoretical models.
+        \item MD simulation also works well for most metals.
+    \end{itemize}
+\end{frame}
+\begin{frame}
+    \frametitle{Results}
+    \framesubtitle{Diffusion Coefficient \& Hard Sphere Diameter}
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \begin{figure}
+%                   \includegraphics[height=5.5cm,width=5.5cm ]{data/diffusion.eps}
+                \caption{Comparison of Experimental and predicted self-diffusion coefficient using various LFCF}
+            \end{figure}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \begin{figure}
+%                   \includegraphics[height=5.5cm,width=5.5cm ]{data/HS.eps}
+                \caption{Comparison of Hard Sphere Diameter predicted using various LFCF}
+            \end{figure}
+        \end{column}
+    \end{columns}
+\end{frame}
+\begin{frame}
+    \begin{figure}
+%           \includegraphics[height=5.5cm,width=5.5cm ]{data/diffusion_cs.eps}
+        \caption{Comparison of Experimental and predicted self-diffusion coefficient of LFCF using CS approximation}
+    \end{figure}
+\end{frame}

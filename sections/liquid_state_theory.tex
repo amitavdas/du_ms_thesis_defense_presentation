@@ -1,0 +1,132 @@
+
+\section{Liquid Structure}
+\subsection{Linearized-Weeks-Chandler-Andersen Theory}
+\begin{frame}
+    \frametitle{LWCA Theory}
+    \framesubtitle{Graphical Solution of Transcendental Equation for Hard Sphere Diameter}
+    \begin{columns}
+        \column{0.63\textwidth}
+        The transcendental equation in LWCA yields effective hard sphere diameter, $\sigma$ for structure~\textsuperscript{[}\footfullcite{lwca1980}\textsuperscript{]}:
+        {   \relsize{-2}
+        \begin{equation}
+            \label{eq:lwca_transcendental_hsd}
+            \beta u(\sigma) = \ln\left( \frac{-2\beta\sigma u'(\sigma)+Y+2}{-\beta\sigma u'(\sigma)+Y+2} \right) = \phi(\sigma)
+        \end{equation}
+        }
+        \vspace{-1em}
+        {
+        \setlength{\leftmargini}{0pt}
+        \begin{itemize}
+            \item $u'(\sigma)$ is the gradient of potential at $\sigma$
+            \item $Y$ is the cavity function
+        \end{itemize}
+        }
+        \column{0.33\textwidth}
+        \vspace{-1.5em}
+        \begin{figure}
+            \captionsetup{font=scriptsize}
+            \hspace{5em} \includegraphics[scale=0.75]{data/liquid_state_theory/sigma_Mn_VS.pdf}
+            \caption{Graphical determination of $\sigma$ using LWCA. \\ Here $\sigma = 2.51 \text{\AA}$.}
+        \end{figure}
+    \end{columns}
+\end{frame}
+\begin{frame}
+    \frametitle{Hard Sphere Diameter}
+    \framesubtitle{Visual Analysis of Metallic Hard Sphere Diameter}
+    \begin{columns}
+        \column{0.55\textwidth}
+        \centering
+        \begin{figure}
+            \captionsetup{font=scriptsize}
+            \hspace{5em} \includegraphics[scale=0.55]{data/liquid_state_theory/hs_heatmap.pdf}
+            \caption{Visual Representation of $\sigma$ variation across LFF.}
+        \end{figure}
+        \column{0.44\textwidth}
+        \setlength{\itemindent}{0pt}
+        { \relsize{-1}
+        Key Takeaways: \\[0.5em]
+        \begin{itemize}
+            \item VS, RT and IU predicts almost similar $\sigma$.
+            \item FD and SK predicts smaller $\sigma$.
+            \item $\sigma$ using SK-LFF are slightly larger than FD-LFF.
+        \end{itemize} }
+    \end{columns}
+\end{frame}
+\subsection{Structure Factor}
+\begin{frame}
+    \frametitle{Structure Factor}
+    \framesubtitle{Ashcroft and Lekner Structure Factor}
+        \vspace{-0.3em}
+        \relsize{-2}
+        Structure factor using Ashcroft and Lekner formalism~\textsuperscript{[}\footfullcite{ashcroft1966}\textsuperscript{]}:
+        \begin{eqnarray}
+            g(r) - 1&=& \frac{1}{2\pi^2 n} \int_0^\infty \! \! [{\color{MLBred} S(q)} - 1] \; \frac{\sin (qr)}{qr} \; q^2 \, dq. \label{eq:gr_from_sq} \\
+            S(q) &=& (1 - n \; {\color{MLBred} C(q)})^{-1}
+        \end{eqnarray}
+        Where {\color{MLBred} $C(q)$} is the direct correlation function by Hasegawa et al.~\textsuperscript{[}\footfullcite{Hasegawa1973}\textsuperscript{]}:
+        \begin{eqnarray}
+            C(q) &=& {-4\pi\sigma^3}\bigg[ - \frac{\cos(q\sigma)}{(q\sigma)^2} (\alpha + \beta + \gamma) \nonumber \\
+                 &+& \frac{\sin(q\sigma)}{(q\sigma)^3} (\alpha + 2\beta + 4\gamma) \nonumber \\
+                 &+& \frac{1}{(q\sigma)^4}\left\{2\cos(q\sigma)(\beta + 6\gamma)  - 2\beta \right\} \nonumber \\
+                 &-& \frac{24 \gamma}{(q\sigma)^5}\left\{\sin(q\sigma) -\frac{\cos(q \sigma)}{q\sigma}-\frac{1}{q\sigma}\right\} \bigg]
+            \label{eq:direct_correlation_function_momentum_space}
+        \end{eqnarray}
+\end{frame}
+\begin{frame}
+    \frametitle{Static Structure Factor}
+    \begin{columns}
+        \column{0.37\textwidth}
+        \raggedright
+        \begin{textblock*}{5cm}(1mm, 17mm)
+            \centering
+            \begin{figure}
+                \captionsetup{font=scriptsize}
+                \hspace{-3.6mm} \begin{subfigure}[b]{0.4\textwidth}
+                    \includegraphics[scale=0.45]{data/liquid_state_theory/sq.Mn.color.pdf}
+                \end{subfigure} \\[0.2em]
+                \begin{subfigure}[b]{0.4\textwidth}
+                    \includegraphics[scale=0.45]{data/liquid_state_theory/sq.Cu.color.pdf}
+                \end{subfigure}
+                \vspace{-0.25em}
+                \caption{Structure Factor of Mn and Cu. Each plot has common horizontal axis.}
+            \end{figure}
+        \end{textblock*}
+        \column{0.62\textwidth} %
+        \relsize{-1} %
+        Key Takeaways:
+        \begin{itemize}
+            \item Theoretical Principal peaks are higher than MD and experimental~\textsuperscript{[}\footfullcite{Waseda1975}\textsuperscript{]} data.
+            \item MD data are found to agree well with experiment except for Mn.
+            \item Long $q$ characteristic of MD data match well with theoretical data for V, Cr, Fe, Co, Ni and Cu.
+        \end{itemize}
+    \end{columns}
+\end{frame}
+\subsection{Radial Distribution Function}
+\begin{frame}
+    \frametitle{Radial Distribution Function}
+    \begin{columns}
+        \column{0.37\textwidth}
+        \raggedright
+        \begin{textblock*}{5cm}(1mm, 17mm)
+            \centering
+            \begin{figure}
+                \captionsetup{font=scriptsize}
+                \hspace{-3.6mm} \begin{subfigure}[b]{0.4\textwidth}
+                    \includegraphics[scale=0.45]{data/liquid_state_theory/gr.Mn.color.pdf}
+                \end{subfigure} \\[0.2em]
+                \begin{subfigure}[b]{0.4\textwidth}
+                    \includegraphics[scale=0.45]{data/liquid_state_theory/gr.Cu.color.pdf}
+                \end{subfigure}
+                \vspace{-0.25em}
+                \caption{$g(r)$ of Mn and Cu. Each plot has common horizontal axis.}
+            \end{figure}
+        \end{textblock*}
+        \column{0.62\textwidth} %
+        \relsize{-1} %
+        Key Takeaways:
+        \begin{itemize}
+            \item Theoretical $g(r)$ in terms of peak position and oscillating tail is consistent with experimental data~\textsuperscript{[}\footfullcite{waseda1980SNCMLAS}\textsuperscript{]}, except for Ti.
+            \item $g(r)$ from MD simulation is consistent with experimental data except for V and Mn.
+        \end{itemize}
+    \end{columns}
+\end{frame}

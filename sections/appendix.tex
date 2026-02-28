@@ -1,0 +1,282 @@
+\appendix
+\section{Appendix}
+\begin{frame}
+    \frametitle{Interionic Interaction}
+    \framesubtitle {Bretonnet and Silbert Pseudopotential}
+        \vspace{1.5em}
+    { \tiny { %\footnotesize
+    \begin{equation*}
+        { \eqnmarkbox[acb]{wr_node}{\textcolor{black}{w(r)}} = \begin{cases}
+                    \displaystyle\sum_{n=1}^{2}\eqnmarkbox[acb]{bn_node}{\textcolor{black}{B_n}}{\exp{\left(\frac{-r}{n\eqnmarkbox[acb]{a_node}{\textcolor{black}{a}}}\right)}} & \text{for } r < \eqnmarkbox[acr]{rc_node}{\textcolor{black}{R_c}} \\
+                    {-\eqnmarkbox[acr]{zs_node}{\textcolor{black}{Z_s}}\frac{e^2}{r}} & \text{for } r > R_c
+        \end{cases} } \nonumber
+    \end{equation*}
+    \annotate[yshift=3.5em]{above, right}{bn_node}{\textcolor{charcoal_gray_2}{Accounts for} $d$ \textcolor{charcoal_gray_2}{band}}
+    \annotate[yshift=1em]{above, right}{rc_node}{\textcolor{charcoal_gray_2}{Core Radius}}
+    \annotate[yshift=4.6em]{left}{wr_node}{\textcolor{charcoal_gray_2}{Bare Potential}}
+    \annotate[yshift=-1.8em]{below, right}{a_node}{\textcolor{charcoal_gray_2}{Softness parameter}}
+    \annotate[yshift=6.0em, xshift=-10em]{below, left}{zs_node}{\textcolor{charcoal_gray_2}{Effective number of} \\ \textcolor{charcoal_gray_2}{valance $e^-$ per atom,} \\ \textcolor{charcoal_gray_2}{Due to} Positional \\ Uncertainty \textcolor{charcoal_gray_2}{of $s~e^-$} } \\ }
+    \vspace{1em}
+    { %\footnotesize
+        \begin{equation*}
+            \eqnmarkbox[acb]{vr_node}{\textcolor{black}{u_{\text{eff}}(r)}} = \frac{Z_s^2 e^2}{r} \left( 1 - \frac{2}{\pi} \int \eqnmarkbox[acr]{fn_node}{\textcolor{black}{F_N(q)}} \frac{\sin(qr)}{\eqnmarkbox[acb]{q_node}{\textcolor{black}{q}}} \, dq \right) 
+        \end{equation*}
+        \annotate[yshift=1.5em, xshift=15em]{right}{fn_node}{\textcolor{charcoal_gray_2}{Normalised} \\ \textcolor{charcoal_gray_2}{Energy} \\ \textcolor{charcoal_gray_2}{Wavenumber} \\ \textcolor{charcoal_gray_2}{Characteristic}}
+        \annotate[yshift=1em, xshift=6em]{below, right}{q_node}{\textcolor{charcoal_gray_2}{Wave Number}}
+        \annotate[yshift=1.6em, xshift=-5em]{below, left}{vr_node}{\textcolor{charcoal_gray_2}{Effective Inter-ionic} \\ \textcolor{charcoal_gray_2}{Pair Potential}}
+    }
+    \vspace{3.9em}
+    { %\footnotesize
+        \begin{equation*}
+            F_N(q) = \left( \frac{q^2}{4 \pi Z_s e^2} \frac{V}{N} \right)^2 (\eqnmarkbox[acr]{wq_node}{\textcolor{black}{{w_0}(q)}})^2 \left[ 1 - \frac{1}{\eqnmarkbox[acb]{eq_node}{\textcolor{black}{\epsilon(q)}}} \right] \left[1 - \eqnmarkbox[acr]{gq_node}{\textcolor{black}{G(q)}}\right]^{-1}
+        \end{equation*}
+        \annotate[yshift=2.3em]{above, left}{gq_node}{Local Field Function}
+        \annotate[yshift=0.7em, xshift=10em]{below, right}{eq_node}{Dielectric Function}
+        \annotate[yshift=-0.45em, xshift=-8em]{below, left}{wq_node}{Unscreened \textcolor{charcoal_gray_2}{Form Factor}} } }
+\end{frame}
+\begin{frame}
+    \frametitle{Effective Pair Potential}
+    \centering
+    \begin{figure}
+        \includegraphics[scale=0.70]{data/interionic_interaction/vr.pdf}
+        \caption{Presents Effective Pair Potential. All subplots share identical horizontal scale.}
+    \end{figure}
+\end{frame}
+\begin{frame}
+    \frametitle{Screened Form Factor}
+    \centering
+    \begin{figure}
+        \includegraphics[scale=0.70]{data/interionic_interaction/vq.pdf}
+        \caption{Presents Screened Form Factor. All subplots share identical horizontal scale.}
+    \end{figure}
+\end{frame}
+\begin{frame}
+    \frametitle{Static Structure Factor}
+    \centering
+    \begin{figure}
+        \captionsetup{font=scriptsize}
+        \includegraphics[scale=0.55]{data/liquid_state_theory/sq.pdf}
+        \vspace{-0.5em}
+        \caption{Presents a comparison between experimental~\textsuperscript{[}\footfullcite{Waseda1975}\textsuperscript{]}, simulated and theoretical $S(q)$. All subplots share identical horizontal scale.}
+    \end{figure}
+\end{frame}
+\begin{frame}
+    \frametitle{Radial Distribution Function}
+    \centering
+    \begin{figure}
+        \captionsetup{font=scriptsize}
+        \includegraphics[scale=0.55]{data/liquid_state_theory/gr.pdf}
+        \vspace{-0.8em}
+        \caption{Presents a comparison between experimental~\textsuperscript{[}\footfullcite{waseda1980SNCMLAS}\textsuperscript{]}, simulated and theoretical $g(r)$. All subplots share identical horizontal scale.}
+    \end{figure}
+\end{frame}
+\begin{frame}
+    \frametitle{Input Parameters}
+    \relsize{-2}
+    Input data for number density $n$ at temperature $T$ along with core radius $R_c$, softness parameter $a$ and $s$-electron occupancy number $Z_s$ are presented. The data for analytic calculations were taken from ref.~\textsuperscript{[}\footfullcite{gosh2015}\textsuperscript{]}. \\[2em]
+    \centering
+    \tabcolsep=0.05cm
+    \begin{tabular}{|l@{\hspace{1em}}c@{\hspace{1em}}ccc@{\hspace{1em}}c|}
+        \hline
+        Metals & $T$ (K) & $n$ (\AA$^{-3}$) & $R_c$ (a.u.) & $a$ (a.u.) & $Z_s$\\
+        \hline
+        Ti     & 1973    & 0.0522           & 1.800        & 0.415      & 1.4  \\
+        V      & 2173    & 0.0633           & 1.825        & 0.425      & 1.4  \\
+        Cr     & 2173    & 0.0726           & 1.615        & 0.385      & 1.4  \\
+        Mn     & 1533    & 0.0627           & 1.560        & 0.370      & 1.4  \\
+        Fe     & 1833    & 0.0756           & 1.460        & 0.334      & 1.4  \\
+        Co     & 1823    & 0.0787           & 1.250        & 0.268      & 1.4  \\
+        Ni     & 1773    & 0.0792           & 1.080        & 0.217      & 1.4  \\
+        Cu     & 1423    & 0.0755           & 0.810        & 0.142      & 1.4  \\
+        \hline
+    \end{tabular}
+\end{frame}
+\begin{frame}
+    \frametitle{Hard Sphere Diameter ($\sigma$)}
+    \framesubtitle{$\sigma$ (\AA) compared with available data} 
+%   \caption{Presents evaluated Hard Sphere Diameter ($\sigma$) which are compared with available other theoretical, simulated and experimental values.}
+    \relsize{-4}
+    \centering
+    \begin{tabular}{|l@{\hspace{-0.1em}}r|cccccccc|}
+        \hline
+              &      & Ti & V & Cr & Mn & Fe & Co & Ni & Cu \\
+        \hline
+       \mcwlDD{$VS$} & 2.75 & 2.65 & 2.45 & 2.51 & 2.43 & 2.39 & 2.37 & 2.42 \\
+        \hline
+       \mcwlDD{$RT$} & 2.74 & 2.64 & 2.45 & 2.51 & 2.43 & 2.39 & 2.37 & 2.47 \\
+        \hline
+       \mcwlDD{$IU$} & 2.75 & 2.64 & 2.45 & 2.50 & 2.42 & 2.38 & 2.37 & 2.42 \\
+        \hline
+       \mcwlDD{$FD$} & 2.66 & 2.59 & 2.35 & 2.35 & 2.33 & 2.29 & 2.27 & 2.32 \\
+        \hline
+       \mcwlDD{$SK$} & 2.71 & 2.65 & 2.42 & 2.46 & 2.39 & 2.35 & 2.33 & 2.38 \\
+        \hline
+       \mcwlDD{Sim.} & 2.75 & 2.55 & 2.55 & 2.35 & 2.45 & 2.45 & 2.45 & 2.55 \\
+        \hline
+        Expt.~\textsuperscript{[}\footfullcite{Waseda1975}\textsuperscript{]} &      & 2.77 & 2.46 & 2.25 & 2.33 & 2.25 & 2.34 & 2.21 & 2.25 \\
+        \hline
+        \multirow{2}{*}{Theo.}
+              &~\textsuperscript{[}\footfullcite{protopapas1973}\textsuperscript{]}      & 2.92 & 2.72 & 2.59 & --   & 2.55 & 2.53 & 2.53 & 2.58 \\
+              &~\textsuperscript{[}\footfullcite{gosh2015}\textsuperscript{]}      & 2.82 & --   & 2.51 & 2.60 & 2.48 & 2.45 & 2.45 & 2.51 \\
+        \hline
+        Sim.  &~\textsuperscript{[}\footfullcite{JAKSE1996434}\textsuperscript{]}                       
+                     & 2.86 & --   & 2.48 & 2.57 & 2.53 & 2.51 & 2.48 & 2.50 \\
+        \hline
+    \end{tabular}
+\end{frame}
+\begin{frame}
+    \frametitle{Microscopic Insights}
+    \framesubtitle{Friction coefficients ($10^{-10}$ g/s) calculated using theoretical method}
+        \relsize{-5}
+        \begin{center}
+            \begin{tabular}{|@{\hspace{1em}}c@{\hspace{1em}}|@{\hspace{0.3em}}c@{\hspace{0.3em}}|@{\hspace{1em}}r@{\hspace{1em}}r@{\hspace{1em}}r@{\hspace{1em}}r@{\hspace{1em}}r@{\hspace{1em}}r@{\hspace{1em}}r@{\hspace{1em}}r@{\hspace{1em}}|}
+            \hline
+            LFF & Coefficient & Ti & V & Cr & Mn & Fe & Co & Ni & Cu \\
+            \hline
+            \multirow{4}{*}{$VS$}
+            &  \zH          & 30.8 & 46.8 & 37.1 & 25.2 & 36.3 & 38.2 & 31.6 & 27.6 \\
+            &  \zHcs        & 58.1 & 95.0 & 65.7 & 41.6 & 71.2 & 69.9 & 62.5 & 61.0 \\
+            &  \zS          &  4.5 &  2.1 & 10.7 &  8.2 & 18.0 & 19.6 & 29.2 & 50.4 \\
+            &  \zSH         &  3.0 &  3.3 &  4.9 &  5.6 & 11.6 &  7.4 & 16.7 & 28.9 \\
+            \hline
+            \multirow{4}{*}{$RT$}
+            &  \zH          & 27.5 & 47.4 & 37.1 & 24.7 & 31.7 & 37.0 & 30.8 & 17.8 \\
+            &  \zHcs        & 55.7 & 92.8 & 65.7 & 41.0 & 67.6 & 66.2 & 61.9 & 59.8 \\
+            &  \zS          &  4.8 &  1.6 & 12.1 &  7.7 & 18.3 & 15.5 & 24.5 & 44.1 \\
+            &  \zSH         &  2.8 &  3.1 &  8.4 &  4.6 &  9.5 &  5.4 &  9.3 & 10.3 \\
+            \hline
+            \multirow{4}{*}{$IU$}
+            &  \zH          & 28.9 & 47.2 & 35.9 & 23.5 & 30.3 & 35.6 & 29.6 & 27.0 \\
+            &  \zHcs        & 56.7 & 94.3 & 64.5 & 30.0 & 66.2 & 64.9 & 60.9 & 60.1 \\
+            &  \zS          &  4.8 &  1.9 & 11.8 &  7.7 & 18.1 & 15.8 & 24.7 & 43.1 \\
+            &  \zSH         &  2.9 &  3.2 &  8.1 &  4.6 &  9.3 &  5.8 &  9.5 & 14.9 \\
+            \hline
+            \multirow{4}{*}{$FD$}
+            &  \zH          & 18.2 & 30.4 & 20.2 & 10.0 & 26.3 & 19.5 & 24.6 & 24.1 \\
+            &  \zHcs        & 39.1 & 72.5 & 41.3 & 22.6 & 42.5 & 41.7 & 39.4 & 38.6 \\
+            &  \zS          &  3.7 & -1.9 &  8.3 &  5.5 & 13.9 & 22.5 & 21.6 & 13.5 \\
+            &  \zSH         &  2.1 &  0.3 &  5.0 &  3.0 & 11.1 & 13.1 & 19.4 & 19.9 \\
+            \hline
+            \multirow{4}{*}{$SK$}
+            &  \zH          & 26.0 & 46.6 & 20.0 & 20.3 & 32.6 & 22.5 & 30.2 & 28.6 \\
+            &  \zHcs        & 48.8 & 95.6 & 55.8 & 33.4 & 57.0 & 55.7 & 52.2 & 50.0 \\
+            &  \zS          &  4.5 &  2.1 & 10.7 &  8.2 & 18.0 & 19.6 & 29.2 & 50.4 \\
+            &  \zSH         &  3.0 &  3.3 &  4.9 &  5.6 & 11.6 &  7.4 & 16.7 & 28.9 \\
+            \hline
+            \end{tabular} %
+        \end{center} %
+\end{frame}
+\begin{frame}
+    \frametitle{Diffusion}
+    \framesubtitle{Diffusion coefficients ($10^{-5}${cm}\textsuperscript{2}/s) compared with available data} 
+%   \setbeamerfont{footnote}{size=\fontsize{2pt}{1pt}\selectfont}
+    \setlength{\footnotesep}{0pt}
+    \relsize{-7}
+    \begin{center}
+    \begin{tabular}{|@{\hspace{0.5em}}c@{\hspace{0.5em}}|@{\hspace{0.5em}}l@{\hspace{0.5em}}|@{\hspace{0.5em}}c@{\hspace{0.5em}}c@{\hspace{0.5em}}c@{\hspace{0.5em}}c@{\hspace{0.5em}}c@{\hspace{0.5em}}c@{\hspace{0.5em}}c@{\hspace{0.2em}}c@{\hspace{0.2em}}|}
+        \hline
+          \mcwlDDD{}                     & Ti   & V    & Cr   & Mn   & Fe   & Co   & Ni   & Cu   \\
+        \hline
+        \multirow{2}{*}{$VS$} & $D$      & 7.07 & 5.76 & 5.24 & 5.72 & 3.96 & 4.57 & 3.81 & 2.34 \\
+                              & \dcs     & 4.14 & 2.99 & 3.49 & 3.96 & 2.56 & 2.90 & 2.57 & 1.68 \\
+        \hline
+        \multirow{2}{*}{$RT$} & $D$      & 7.76 & 5.75 & 5.21 & 5.72 & 4.35 & 4.25 & 3.79 & 2.72 \\
+                              & \dcs     & 4.30 & 3.07 & 3.48 & 3.98 & 2.89 & 2.65 & 2.56 & 1.72 \\
+        \hline
+        \multirow{2}{*}{$IU$} & $D$      & 7.46 & 5.74 & 5.37 & 5.91 & 4.39 & 4.40 & 3.84 & 2.31 \\
+                              & \dcs     & 4.23 & 3.02 & 3.56 & 4.05 & 2.70 & 2.91 & 2.57 & 1.66 \\
+        \hline
+        \multirow{2}{*}{$FD$} & $D$      & 11.3 & 10.4 & 8.96 & 11.4 & 4.93 & 4.57 & 3.73 & 3.42 \\
+                              & \dcs     & 6.06 & 4.23 & 5.49 & 6.79 & 3.75 & 3.26 & 3.04 & 2.73 \\
+        \hline
+        \multirow{2}{*}{$SK$} & $D$      & 8.11 & 5.77 & 8.42 & 6.21 & 4.13 & 5.08 & 3.22 & 1.82 \\
+                              & \dcs     & 4.83 & 2.97 & 4.20 & 4.49 & 2.92 & 3.04 & 2.49 & 1.52 \\
+        \hline
+      \mcwlDDD{$D_{\text{sim}}$}         & 5.04 & 5.70 & 5.03 & 2.77 & 4.28 & 3.97 & 3.88 & 3.20 \\
+        \hline
+        \multicolumn{1}{|c}{Theo.}
+                              &          & 7.32 & 8.49 & 4.26 & 4.19 & 4.56 & 4.75 & 4.45 & 3.61, 3.73        \\
+        \hline
+    \mcwlDDD{Expt.}                      & 5.30~\textsuperscript{[}\footfullcite{meyer2009Ti}\textsuperscript{]}              
+                                                & -- & -- & -- & 2.91~\textsuperscript{[}\footfullcite{meyer2019Fe}\textsuperscript{]}              
+                                                                     & -- & 3.55~\textsuperscript{[}\footfullcite{meyer2008Ni}\textsuperscript{]}             
+                                                                                          & 3.76~\textsuperscript{[}\footfullcite{meyer2010Cu}\textsuperscript{]}              \\
+        \hline
+        \multicolumn{1}{|c}{\multirow{2}{*}{Sim.}}
+                              &~\textsuperscript{[}\footfullcite{YOKOYAMA2000145}\textsuperscript{]}          &  --  &  --  &  --  &  --  & 4.31 & 4.13 & 4.61 & 3.57              \\
+        \multicolumn{1}{|c}{} &~\textsuperscript{[}\footfullcite{YOKOYAMA1998172}\textsuperscript{]}          &  --  &  --  &  --  &  --  & 4.22 & 3.51 & 3.84 & 3.68              \\
+        \hline
+        \end{tabular}
+    \end{center}
+\end{frame}
+\begin{frame}
+    \frametitle{Finite Sampling Effects}
+    \framesubtitle{Analysis of finite-size and finite-time effects.}
+            \relsize{-4}
+            \begin{center}
+            \begin{tabular}{|c|@{\hspace{0.7em}}c@{\hspace{0.7em}}c@{\hspace{0.7em}}c@{\hspace{0.7em}}c@{\hspace{0.7em}}c@{\hspace{0.7em}}c@{\hspace{0.7em}}c@{\hspace{0.7em}}c@{\hspace{0.7em}}|}
+            \hline
+            Metals  & Ti         & V          & Cr   & Mn   & Fe         & Co         & Ni         & Cu         \\ \hline
+          $D_{N_0}$ & 5.04       & 5.70       & 5.03 & 2.77 & 4.28       & 3.97       & 3.88       & 3.20       \\
+          $D_{N_1}$ & 5.18       & 5.75       & 5.11 & 2.76 & 4.35       & 3.86       & 3.92       & 3.34       \\
+          $D_{N_2}$ & 5.14       & 5.86       & 5.06 & 2.74 & 4.31       & 3.97       & 4.00       & 3.32       \\ \hline
+%         D\_N\_3 &            &            &      &      &            &            &            &            \\
+$\langle D_{N} \rangle$
+                    &
+\makecell[c]
+         {$5.12$ \\ $\pm 0.072$} &
+          \makecell[c]{$5.77$ \\ $\pm 0.082$} &
+                \makecell[c]{$5.07$ \\ $\pm 0.040$} &
+                        \makecell[c]{$2.76$ \\ $\pm 0.015$} &
+                                     \makecell[c]{$4.31$ \\ $\pm 0.035$} &
+                                                  \makecell[c]{$3.93$ \\ $\pm 0.064$} &
+                                                               \makecell[c]{$3.93$ \\ $\pm 0.061$} & \makecell[c]{$3.25$ \\ $\pm 0.076$} \\ \hline
+          $D_{t_0}$ & 5.10       & 5.76       & 5.05 & 2.73 & 4.29       & 3.86       & 3.93       & 3.25       \\
+          $D_{t_1}$ & 5.17       & 5.74       & 5.08 & 2.78 & 4.33       & 3.84       & 3.89       & 3.22       \\
+          $D_{t_2}$ & 5.19       & 5.77       & 5.04 & 2.80 & 4.29       & 3.84       & 3.93       & 3.24       \\
+          $D_{t_3}$ & 5.16       & 5.76       & 5.04 & 2.78 & 4.25       & 3.86       & 3.92       & 3.25       \\ \hline
+$\langle D_{t} \rangle$
+                    &
+\makecell[c]
+         {$5.15$ \\ $\pm 0.040$} &
+          \makecell[c]{$5.76$ \\ $\pm 0.011$} &
+                \makecell[c]{$5.05$ \\ $\pm 0.015$} &
+                        \makecell[c]{$2.77$ \\ $\pm 0.031$} &
+                                     \makecell[c]{$4.29$ \\ $\pm 0.032$} &
+                                                  \makecell[c]{$3.85$ \\ $\pm 0.008$} &
+                                                               \makecell[c]{$3.92$ \\ $\pm 0.018$} & \makecell[c]{$3.24$ \\ $\pm 0.016$} \\ \hline
+            \end{tabular}
+            \end{center}
+
+                For finite-size effect, $D_{N_0}, D_{N_1}, D_{N_2}$ correspond to varying system sizes of 11664, 21296 and 31250 atoms for Ti, V, Cr, Mn, Fe, and 10976, 23328, and 32000 atoms for Co, Ni, Cu with fixed production run of 1 ns using a time step of 1 fs. And for finite-time effect, $D_{t_0}, D_{t_1}, D_{t_2}, D_{t_3}$ correspond to fixed system size (11664 atoms for Ti, V, Cr, Mn, Fe and 10976 atoms for Co, Ni, Cu) but with varying production runs of time length 1 ns, 33 ns, 66 ns, and 99 ns, respectively using a time step of 3 fs. Here $\langle D_{N} \rangle$ is the average of $D_{N_0}$, $D_{N_1}$, $D_{N_2}$ and $\langle D_{t} \rangle$ is the average of $D_{t_0}$, $D_{t_1}$, $D_{t_2}$, $D_{t_3}$.
+\end{frame}
+\begin{frame}
+    \frametitle{Quantitative Analysis}
+    Here, $N_{acc}^{D}$ and $N_{acc}^{\sigma}$ are the number of accurate predictions within acceptable range using \% error based on $D$ and $\sigma$ data respectively.
+
+    \relsize{-4}
+    \centering
+\begin{tabular}{|l|c|c|}
+     \hline
+    \multirow{2}{*}{Method} & \multirow{2}{*}{$N_{acc}^{D}$} & \multirow{2}{*}{$N_{acc}^{\sigma}$} \\
+    & &  \\
+     \hline
+$VS$                  & 3 & \multirow{2}{*}{18}\\
+$VS_{CS}$             & 0 &    \\
+      \hline
+$RT$                  & 5 & \multirow{2}{*}{19}\\
+$RT_{CS}$             & 1 &    \\
+      \hline
+$IU$                  & 5 & \multirow{2}{*}{16}\\
+$IU_{CS}$             & 1 &    \\
+      \hline
+$FD$                  & 3 & \multirow{2}{*}{9 }\\
+$FD_{CS}$             & 0 &    \\
+      \hline
+$SK$                  & 2 & \multirow{2}{*}{11}\\
+$SK_{CS}$             & 2 &    \\
+      \hline
+$Sim.$                & 5 & 20\\
+     \hline
+\end{tabular}
+\end{frame}

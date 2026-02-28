@@ -1,0 +1,142 @@
+%\documentclass[unknownkeysallowed, usenames, dvipsnames, 12pt, aspectratio=169]{beamer}
+
+\documentclass{if-beamer}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{anyfontsize}
+\usepackage{resizegather}
+\usepackage{annotate-equations}     %: annotate equations using fixed arrows and boxes
+\usepackage{pgfplots}
+\usepackage{xcolor}                 %: color
+\usepackage{tikzlings}
+\usepackage{tcolorbox}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{relsize}                %: change size of fonts
+\usepackage{caption}                %: to use \captionsetup{font=scriptsize}
+\usepackage{bm}                     %: bold math symbols
+\usepackage{subcaption}             %: sub figure
+\usepackage{appendixnumberbeamer}   %: makes frames after \appendix unnumbered
+\usepackage{jabbrv}                 %: abbreviate journal names
+\usepackage[absolute,overlay]{textpos}
+%\usepackage[backend=biber,style=authoryear,citestyle=authoryear-comp]{biblatex}
+%\usepackage[backend=biber,style=numeric-comp,sorting=none,maxbibnames=3]{biblatex}
+\usepackage[
+    backend=biber,
+    style=phys,
+    sorting=none,
+    doi=false,
+    url=false,
+    maxnames=1,
+    giveninits=true,
+    eprint=false,
+    biblabel=brackets,
+    articletitle=false
+]{biblatex}
+
+\addbibresource{references.bib}
+
+\pgfplotsset{compat=1.18}
+
+\definecolor{maroon}     {RGB}{0,33,71}
+
+% custom colors for white background
+\definecolor{dark_blue_1}     {RGB}{0,33,71}
+\definecolor{dark_blue_2}     {RGB}{30,58,95}
+\definecolor{deep_red_1}      {RGB}{139,0,0}
+\definecolor{deep_red_2}      {RGB}{164,0,0}
+\definecolor{dark_green_1}    {RGB}{11,61,46}
+\definecolor{dark_green_2}    {RGB}{0,77,64}
+\definecolor{charcoal_gray_1} {RGB}{51,51,51}
+\definecolor{charcoal_gray_2} {RGB}{74,74,74}
+
+\definecolor{myBLUE} {rgb}{0,0,1}
+
+% custom colors
+\definecolor{SiennaOrange}    {HTML}{ee6c4d}
+\definecolor{BedazzledBlue}   {HTML}{3d5a80}
+\definecolor{CaribbeanGreen}  {HTML}{06d6a0}
+
+\definecolor{MLBred}          {HTML}{D50032}        % Major League Baseball
+\definecolor{blue_0}          {HTML}{1F77B4}        % Major League Baseball
+
+\colorlet{acb}                 {dark_blue_2}           % annotation colour, blue
+\colorlet{acr}                 {deep_red_1}           % annotation colour, red
+
+%\usepackage{standalone}
+%\input{./data/miscellaneous/common.tex}
+
+
+\newcommand{\zHcs}{$\zeta_{H_{CS}}$}
+\newcommand{\zH}{$\zeta_{H}$}
+\newcommand{\zS}{$\zeta_{S}$}
+\newcommand{\zSH}{$\zeta_{SH}$}
+
+\newcommand{\dcs}{$D_{CS}$}
+
+\newcommand{\mc}[1]{\multicolumn{2}{c}{#1}}
+\newcommand{\mcwlD}[1]{\multicolumn{2}{|c|@{\hspace{1em}}}{#1}}
+\newcommand{\mcwlDD}[1]{\multicolumn{2}{|c|}{#1}}
+\newcommand{\mcwlDDD}[1]{\multicolumn{2}{|c|@{\hspace{0.5em}}}{#1}}
+
+
+%: beamer options
+
+\setbeamertemplate{caption}[numbered]
+
+
+% ----- ONE outline only (no auto mini-TOCs)
+\AtBeginSection{}        % disable section hooks
+\AtBeginSubsection{}     % disable subsection hooks
+\setbeamertemplate{section page}[none]
+\setbeamertemplate{subsection page}[none]
+\setcounter{tocdepth}{2} % allow subsections on the single outline slide
+
+% Add bullets for section and subsection titles in TOC
+\setbeamertemplate{section in toc}{%
+  \leavevmode\leftskip=1.75em%
+  \usebeamercolor[fg]{section in toc}%
+  \llap{\textbullet\hskip1em}%
+  \inserttocsection%
+  \par
+}
+
+\setbeamertemplate{subsection in toc}{%
+  \leavevmode\leftskip=3.5em%
+  \usebeamercolor[fg]{section in toc}%
+  \llap{\textbullet\hskip1em}%
+  \inserttocsubsection%
+  \par
+}
+
+% itemize
+\setbeamertemplate{itemize item}{\textbullet}
+\setbeamertemplate{itemize subitem}{\textbullet}
+\setbeamertemplate{itemize subsubitem}{\textbullet}
+
+\title[M. S. Thesis]{\large Influence of Interionic Interactions on Atomic Diffusion of Liquid 3$d$ Transition Metals: A Study using Linear Trajectory Theory and Molecular Dynamics}
+\author{Amitav Das}
+\institute[]{
+     {Session: 2022-23} \\
+     \vspace{5pt}
+     {Exam Roll: 2338456} \\
+     \vspace{5pt}
+     {Registration Number: 2018-925-715} \\
+     \vspace{5pt}
+    {Department of Physics, University of Dhaka, Bangladesh} \\
+}
+%\setbeamertemplate{date}{}
+
+\setbeamerfont{footnote}{size=\tiny}
+
+\begin{document}
+    \input{sections/title_outline}
+    \input{sections/introduction}
+    \input{sections/molecular_dynamics}
+    \input{sections/interionic_interactions}
+    \input{sections/liquid_state_theory}
+    \input{sections/diffusion}
+    \input{sections/conclusion}
+    \input{sections/appendix}
+\end{document}

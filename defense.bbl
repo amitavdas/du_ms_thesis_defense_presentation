@@ -1,0 +1,1092 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{ichikawa1969}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=c650874c1f69f1689f8416791e5e75a8}{%
+           family={Ichikawa},
+           familyi={I\bibinitperiod},
+           given={Kazuhiko},
+           giveni={K\bibinitperiod}}}%
+        {{hash=26f7414cf9d8e7c63c2c399f6501d45d}{%
+           family={Shimoji},
+           familyi={S\bibinitperiod},
+           given={Mitsuo},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{887cf33f9db13d3b9ab9954df182f17a}
+      \strng{fullhash}{ca4dadf31f56ffd8bf2f1551939a95c1}
+      \strng{fullhashraw}{ca4dadf31f56ffd8bf2f1551939a95c1}
+      \strng{bibnamehash}{887cf33f9db13d3b9ab9954df182f17a}
+      \strng{authorbibnamehash}{887cf33f9db13d3b9ab9954df182f17a}
+      \strng{authornamehash}{887cf33f9db13d3b9ab9954df182f17a}
+      \strng{authorfullhash}{ca4dadf31f56ffd8bf2f1551939a95c1}
+      \strng{authorfullhashraw}{ca4dadf31f56ffd8bf2f1551939a95c1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Philosophical Magazine: A Journal of Theoretical Experimental and Applied Physics}
+      \field{number}{164}
+      \field{title}{Self-diffusion in liquid metals}
+      \field{volume}{20}
+      \field{year}{1969}
+      \field{pages}{341\bibrangedash 345}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1080/14786436908228705
+      \endverb
+      \verb{eprint}
+      \verb https://doi.org/10.1080/14786436908228705
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1080/14786436908228705
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1080/14786436908228705
+      \endverb
+    \endentry
+    \entry{manna2023}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b829e56c42b11b27ca8868a2aecba0fb}{%
+           family={Manna},
+           familyi={M\bibinitperiod},
+           given={Mahir},
+           giveni={M\bibinitperiod}}}%
+        {{hash=67b113419f83b2c3dadbea4e92a59623}{%
+           family={Gosh},
+           familyi={G\bibinitperiod},
+           given={R.\bibnamedelimi C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{54407f7ad7ddf6b49db2ee81477e58bd}
+      \strng{fullhash}{31de01de8b20963991aa60258b95744f}
+      \strng{fullhashraw}{31de01de8b20963991aa60258b95744f}
+      \strng{bibnamehash}{54407f7ad7ddf6b49db2ee81477e58bd}
+      \strng{authorbibnamehash}{54407f7ad7ddf6b49db2ee81477e58bd}
+      \strng{authornamehash}{54407f7ad7ddf6b49db2ee81477e58bd}
+      \strng{authorfullhash}{31de01de8b20963991aa60258b95744f}
+      \strng{authorfullhashraw}{31de01de8b20963991aa60258b95744f}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0921-4526}
+      \field{journaltitle}{Physica B: Condensed Matter}
+      \field{title}{Calculation of diffusion coefficient of liquid less simple metals}
+      \field{volume}{649}
+      \field{year}{2023}
+      \field{pages}{414482}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.physb.2022.414482
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0921452622007670
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0921452622007670
+      \endverb
+      \keyw{Pair correlation function,Static structure factor,Friction coefficient,Hard sphere diameter,Diffusion coefficient}
+    \endentry
+    \entry{Bretonnet1992}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=0bc5d979f90944dcfe951753d2caea8a}{%
+           family={Bretonnet},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=8a23a937744592fcb18b08efc95e02fb}{%
+           family={Silbert},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{fd719d14e3d379883e5e234022038671}
+      \strng{fullhash}{f08a82fa163b1828bf1850f91a1d66a9}
+      \strng{fullhashraw}{f08a82fa163b1828bf1850f91a1d66a9}
+      \strng{bibnamehash}{fd719d14e3d379883e5e234022038671}
+      \strng{authorbibnamehash}{fd719d14e3d379883e5e234022038671}
+      \strng{authornamehash}{fd719d14e3d379883e5e234022038671}
+      \strng{authorfullhash}{f08a82fa163b1828bf1850f91a1d66a9}
+      \strng{authorfullhashraw}{f08a82fa163b1828bf1850f91a1d66a9}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physics and Chemistry of Liquids}
+      \field{number}{3}
+      \field{title}{Interionic Interactions in Transition Metals. Application to Vanadium}
+      \field{volume}{24}
+      \field{year}{1992}
+      \field{pages}{169\bibrangedash 176}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1080/00319109208027266
+      \endverb
+      \verb{eprint}
+      \verb https://doi.org/10.1080/00319109208027266
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1080/00319109208027266
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1080/00319109208027266
+      \endverb
+    \endentry
+    \entry{ahmed2002}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=36e5c883066d30a42112fe1c063aaacd}{%
+           family={Ziauddin\bibnamedelima Ahmed},
+           familyi={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           given={A.\bibnamedelimi Z.},
+           giveni={A\bibinitperiod\bibinitdelim Z\bibinitperiod}}}%
+        {{hash=773781981aff3720fcc54aa4d4d55fc2}{%
+           family={Bhuiyan},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{d792634ff1dd889e296e861c92dfdab3}
+      \strng{fullhash}{52b72423b33222648d3623cc250f6302}
+      \strng{fullhashraw}{52b72423b33222648d3623cc250f6302}
+      \strng{bibnamehash}{d792634ff1dd889e296e861c92dfdab3}
+      \strng{authorbibnamehash}{d792634ff1dd889e296e861c92dfdab3}
+      \strng{authornamehash}{d792634ff1dd889e296e861c92dfdab3}
+      \strng{authorfullhash}{52b72423b33222648d3623cc250f6302}
+      \strng{authorfullhashraw}{52b72423b33222648d3623cc250f6302}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Modern Physics B}
+      \field{number}{25}
+      \field{title}{Application of the EAM potentials to the study of diffusion coefficients of liquid noble and transition metals}
+      \field{volume}{16}
+      \field{year}{2002}
+      \field{pages}{3837\bibrangedash 3846}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1142/S0217979202013171
+      \endverb
+      \verb{eprint}
+      \verb https://doi.org/10.1142/S0217979202013171
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1142/S0217979202013171
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1142/S0217979202013171
+      \endverb
+    \endentry
+    \entry{BHUIYAN199945}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=773781981aff3720fcc54aa4d4d55fc2}{%
+           family={Bhuiyan},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=81072df588ef096e98854e07b81ba5e2}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=fb115d5b619e1cae236ebc11f9e26b20}{%
+           family={Khaleque},
+           familyi={K\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=9d9d652f00d4f746a6b62d8cf7a4e317}{%
+           family={Rashid},
+           familyi={R\bibinitperiod},
+           given={R.\bibnamedelimi I.\bibnamedelimi M.\bibnamedelimi A.},
+           giveni={R\bibinitperiod\bibinitdelim I\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=fb1c87ad7f848ad6a3ebe1bb6bc9e0bd}{%
+           family={{Mujibur Rahman}},
+           familyi={M\bibinitperiod},
+           given={S.\bibnamedelimi M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{faa17b7ac2d1023f6ed3c0c671e493c7}
+      \strng{fullhash}{ca6038de9a2f31a143330e4ad0f5db1e}
+      \strng{fullhashraw}{ca6038de9a2f31a143330e4ad0f5db1e}
+      \strng{bibnamehash}{faa17b7ac2d1023f6ed3c0c671e493c7}
+      \strng{authorbibnamehash}{faa17b7ac2d1023f6ed3c0c671e493c7}
+      \strng{authornamehash}{faa17b7ac2d1023f6ed3c0c671e493c7}
+      \strng{authorfullhash}{ca6038de9a2f31a143330e4ad0f5db1e}
+      \strng{authorfullhashraw}{ca6038de9a2f31a143330e4ad0f5db1e}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0022-3093}
+      \field{journaltitle}{Journal of Non-Crystalline Solids}
+      \field{title}{Liquid state structure of some noble and transition metals}
+      \field{volume}{250-252}
+      \field{year}{1999}
+      \field{pages}{45\bibrangedash 47}
+      \range{pages}{3}
+      \verb{doi}
+      \verb 10.1016/S0022-3093(99)00211-2
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0022309399002112
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0022309399002112
+      \endverb
+    \endentry
+    \entry{eamfs1984}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a38a85885ed089b356c773ff3fdb07f2}{%
+           family={Finnis},
+           familyi={F\bibinitperiod},
+           given={M.\bibnamedelimi W.},
+           giveni={M\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=4e344905407dfd397fdc6c6fb38c7e04}{%
+           family={Sinclair},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{c0279a7301da936dd67cb9babbff9282}
+      \strng{fullhash}{371da28e5c070c3d2c9205fb69f70614}
+      \strng{fullhashraw}{371da28e5c070c3d2c9205fb69f70614}
+      \strng{bibnamehash}{c0279a7301da936dd67cb9babbff9282}
+      \strng{authorbibnamehash}{c0279a7301da936dd67cb9babbff9282}
+      \strng{authornamehash}{c0279a7301da936dd67cb9babbff9282}
+      \strng{authorfullhash}{371da28e5c070c3d2c9205fb69f70614}
+      \strng{authorfullhashraw}{371da28e5c070c3d2c9205fb69f70614}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Philosophical Magazine A}
+      \field{number}{1}
+      \field{title}{A simple empirical N-body potential for transition metals}
+      \field{volume}{50}
+      \field{year}{1984}
+      \field{pages}{45\bibrangedash 55}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1080/01418618408244210
+      \endverb
+      \verb{eprint}
+      \verb https://doi.org/10.1080/01418618408244210
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1080/01418618408244210
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1080/01418618408244210
+      \endverb
+    \endentry
+    \entry{GOSH20125527}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=67b113419f83b2c3dadbea4e92a59623}{%
+           family={Gosh},
+           familyi={G\bibinitperiod},
+           given={R.\bibnamedelimi C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=5c300fc2a479b74747431b192d88005d}{%
+           family={Amin},
+           familyi={A\bibinitperiod},
+           given={M.\bibnamedelimi R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=36e5c883066d30a42112fe1c063aaacd}{%
+           family={{Ziauddin Ahmed}},
+           familyi={Z\bibinitperiod},
+           given={A.\bibnamedelimi Z.},
+           giveni={A\bibinitperiod\bibinitdelim Z\bibinitperiod}}}%
+        {{hash=c9f65627a0e7fd98e8364fe1848301a8}{%
+           family={Syed},
+           familyi={S\bibinitperiod},
+           given={Ishtiaque\bibnamedelima M.},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=773781981aff3720fcc54aa4d4d55fc2}{%
+           family={Bhuiyan},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{fullhash}{297145ebf7609294755f6283e4bce6d7}
+      \strng{fullhashraw}{297145ebf7609294755f6283e4bce6d7}
+      \strng{bibnamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authorbibnamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authornamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authorfullhash}{297145ebf7609294755f6283e4bce6d7}
+      \strng{authorfullhashraw}{297145ebf7609294755f6283e4bce6d7}
+      \field{extraname}{1}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0169-4332}
+      \field{journaltitle}{Applied Surface Science}
+      \field{number}{15}
+      \field{title}{Calculation of surface entropy of liquid transition and noble metals}
+      \field{volume}{258}
+      \field{year}{2012}
+      \field{pages}{5527\bibrangedash 5532}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/j.apsusc.2011.11.118
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0169433211018770
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0169433211018770
+      \endverb
+      \keyw{Transition metal,Noble metal,Hard sphere diameter,Packing fraction,Surface entropy}
+    \endentry
+    \entry{GOSH2013127}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=67b113419f83b2c3dadbea4e92a59623}{%
+           family={Gosh},
+           familyi={G\bibinitperiod},
+           given={R.\bibnamedelimi C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=c9f65627a0e7fd98e8364fe1848301a8}{%
+           family={Syed},
+           familyi={S\bibinitperiod},
+           given={Ishtiaque\bibnamedelima M.},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=f8f73df40b30f24b8e5d746a57e52985}{%
+           family={Amin},
+           familyi={A\bibinitperiod},
+           given={Zahurul},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=773781981aff3720fcc54aa4d4d55fc2}{%
+           family={Bhuiyan},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{fullhash}{21cf1d795b6894b47b6324bfd7867b8e}
+      \strng{fullhashraw}{21cf1d795b6894b47b6324bfd7867b8e}
+      \strng{bibnamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authorbibnamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authornamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authorfullhash}{21cf1d795b6894b47b6324bfd7867b8e}
+      \strng{authorfullhashraw}{21cf1d795b6894b47b6324bfd7867b8e}
+      \field{extraname}{2}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0921-4526}
+      \field{journaltitle}{Physica B: Condensed Matter}
+      \field{title}{A comparative study on temperature dependent diffusion coefficient of liquid Fe}
+      \field{volume}{426}
+      \field{year}{2013}
+      \field{pages}{127\bibrangedash 131}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1016/j.physb.2013.06.022
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0921452613003852
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0921452613003852
+      \endverb
+      \keyw{Diffusion coefficient,Hard sphere diameter,Excess entropy,Pair correlation function,Liquid metal}
+    \endentry
+    \entry{lwca1980}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=8e544b338c93d652a84b44044acdb4eb}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=8a23a937744592fcb18b08efc95e02fb}{%
+           family={Silbert},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=0f32e59ff51b737c3f7c2afa560d00f3}{%
+           family={Young},
+           familyi={Y\bibinitperiod},
+           given={W.\bibnamedelimi H.},
+           giveni={W\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \strng{namehash}{efd47585d1674df393ccd987c916729b}
+      \strng{fullhash}{bd30dc1348d94f2c673fd4b4d7fe7a3c}
+      \strng{fullhashraw}{bd30dc1348d94f2c673fd4b4d7fe7a3c}
+      \strng{bibnamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authorbibnamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authornamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authorfullhash}{bd30dc1348d94f2c673fd4b4d7fe7a3c}
+      \strng{authorfullhashraw}{bd30dc1348d94f2c673fd4b4d7fe7a3c}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0301-0104}
+      \field{journaltitle}{Chemical Physics}
+      \field{number}{1}
+      \field{title}{A simplified WCA theory of liquid structure}
+      \field{volume}{49}
+      \field{year}{1980}
+      \field{pages}{147\bibrangedash 152}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/0301-0104(80)85048-8
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/0301010480850488
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/0301010480850488
+      \endverb
+    \endentry
+    \entry{ashcroft1966}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=61250c14134c39a8345b4a271c7df68e}{%
+           family={Ashcroft},
+           familyi={A\bibinitperiod},
+           given={N.\bibnamedelimi W.},
+           giveni={N\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=7b35d9c571b55293f02de989eff7b07f}{%
+           family={Lekner},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Physical Society}%
+      }
+      \strng{namehash}{9c19de13010a783b4c132d8d5040d843}
+      \strng{fullhash}{1b6cd12bfcabb59855401e6e6530759e}
+      \strng{fullhashraw}{1b6cd12bfcabb59855401e6e6530759e}
+      \strng{bibnamehash}{9c19de13010a783b4c132d8d5040d843}
+      \strng{authorbibnamehash}{9c19de13010a783b4c132d8d5040d843}
+      \strng{authornamehash}{9c19de13010a783b4c132d8d5040d843}
+      \strng{authorfullhash}{1b6cd12bfcabb59855401e6e6530759e}
+      \strng{authorfullhashraw}{1b6cd12bfcabb59855401e6e6530759e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issue}{1}
+      \field{journaltitle}{Phys. Rev.}
+      \field{month}{5}
+      \field{title}{Structure and Resistivity of Liquid Metals}
+      \field{volume}{145}
+      \field{year}{1966}
+      \field{pages}{83\bibrangedash 90}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1103/PhysRev.145.83
+      \endverb
+      \verb{urlraw}
+      \verb https://link.aps.org/doi/10.1103/PhysRev.145.83
+      \endverb
+      \verb{url}
+      \verb https://link.aps.org/doi/10.1103/PhysRev.145.83
+      \endverb
+    \endentry
+    \entry{Hasegawa1973}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=7ed144121c5c5c8e242f9a9006e56046}{%
+           family={Hasegawa},
+           familyi={H\bibinitperiod},
+           given={Masayuki},
+           giveni={M\bibinitperiod}}}%
+        {{hash=b2fb4dc19b000cc82f856d824c5bf1ca}{%
+           family={Watabe},
+           familyi={W\bibinitperiod},
+           given={Mitsuo},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{d70851b63673578c1717f160960b859d}
+      \strng{fullhash}{9dd80b1ea196031424429f10ddb79ef4}
+      \strng{fullhashraw}{9dd80b1ea196031424429f10ddb79ef4}
+      \strng{bibnamehash}{d70851b63673578c1717f160960b859d}
+      \strng{authorbibnamehash}{d70851b63673578c1717f160960b859d}
+      \strng{authornamehash}{d70851b63673578c1717f160960b859d}
+      \strng{authorfullhash}{9dd80b1ea196031424429f10ddb79ef4}
+      \strng{authorfullhashraw}{9dd80b1ea196031424429f10ddb79ef4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Physical Society of Japan}
+      \field{number}{6}
+      \field{title}{Theory of Thermodynamic Properties of Liquid Metals}
+      \field{volume}{36}
+      \field{year}{1974}
+      \field{pages}{1510\bibrangedash 1515}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1143/JPSJ.36.1510
+      \endverb
+      \verb{eprint}
+      \verb https://doi.org/10.1143/JPSJ.36.1510
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1143/JPSJ.36.1510
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1143/JPSJ.36.1510
+      \endverb
+    \endentry
+    \entry{Waseda1975}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=14555adcab92e4441a8cdb6dacc05554}{%
+           family={Waseda},
+           familyi={W\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=6e07f8d299b596b485f46b997fe9b6a3}{%
+           family={Tamaki},
+           familyi={T\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{70d50972c2a9244de9625f65bd455d5b}
+      \strng{fullhash}{2d05e79d721746b4292ea87d78c05f54}
+      \strng{fullhashraw}{2d05e79d721746b4292ea87d78c05f54}
+      \strng{bibnamehash}{70d50972c2a9244de9625f65bd455d5b}
+      \strng{authorbibnamehash}{70d50972c2a9244de9625f65bd455d5b}
+      \strng{authornamehash}{70d50972c2a9244de9625f65bd455d5b}
+      \strng{authorfullhash}{2d05e79d721746b4292ea87d78c05f54}
+      \strng{authorfullhashraw}{2d05e79d721746b4292ea87d78c05f54}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Philosophical Magazine: A Journal of Theoretical Experimental and Applied Physics}
+      \field{number}{2}
+      \field{title}{The structures of 3d-transition metals in the liquid state}
+      \field{volume}{32}
+      \field{year}{1975}
+      \field{pages}{273\bibrangedash 281}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1080/14786437508219953
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1080/14786437508219953
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1080/14786437508219953
+      \endverb
+    \endentry
+    \entry{waseda1980SNCMLAS}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=14555adcab92e4441a8cdb6dacc05554}{%
+           family={Waseda},
+           familyi={W\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill International Book Company}%
+      }
+      \strng{namehash}{14555adcab92e4441a8cdb6dacc05554}
+      \strng{fullhash}{14555adcab92e4441a8cdb6dacc05554}
+      \strng{fullhashraw}{14555adcab92e4441a8cdb6dacc05554}
+      \strng{bibnamehash}{14555adcab92e4441a8cdb6dacc05554}
+      \strng{authorbibnamehash}{14555adcab92e4441a8cdb6dacc05554}
+      \strng{authornamehash}{14555adcab92e4441a8cdb6dacc05554}
+      \strng{authorfullhash}{14555adcab92e4441a8cdb6dacc05554}
+      \strng{authorfullhashraw}{14555adcab92e4441a8cdb6dacc05554}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{isbn}{9780070684263}
+      \field{series}{Advanced Book Program}
+      \field{year}{1980}
+      \verb{urlraw}
+      \verb https://books.google.com.bd/books?id=FsF4AAAAIAAJ
+      \endverb
+      \verb{url}
+      \verb https://books.google.com.bd/books?id=FsF4AAAAIAAJ
+      \endverb
+    \endentry
+    \entry{gosh2015}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=67b113419f83b2c3dadbea4e92a59623}{%
+           family={Gosh},
+           familyi={G\bibinitperiod},
+           given={R.\bibnamedelimi C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=a99689fcd00b58f0c7530ad013191111}{%
+           family={Das},
+           familyi={D\bibinitperiod},
+           given={Ramprosad},
+           giveni={R\bibinitperiod}}}%
+        {{hash=09f3fd6fb78093fed855e3140c513aab}{%
+           family={Sen},
+           familyi={S\bibinitperiod},
+           given={Sumon\bibnamedelima C.},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=773781981aff3720fcc54aa4d4d55fc2}{%
+           family={Bhuiyan},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi M.},
+           giveni={G\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{fullhash}{37dfabebc5da0b649005c4f563e090d4}
+      \strng{fullhashraw}{37dfabebc5da0b649005c4f563e090d4}
+      \strng{bibnamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authorbibnamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authornamehash}{005b89467e6a0084c0b9c64fd9e96930}
+      \strng{authorfullhash}{37dfabebc5da0b649005c4f563e090d4}
+      \strng{authorfullhashraw}{37dfabebc5da0b649005c4f563e090d4}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0039-6028}
+      \field{journaltitle}{Surface Science}
+      \field{title}{Surface entropy of liquid transition and noble metals}
+      \field{volume}{637-638}
+      \field{year}{2015}
+      \field{pages}{63\bibrangedash 68}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/j.susc.2015.03.014
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0039602815000746
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0039602815000746
+      \endverb
+      \keyw{Surface entropy,Pair correlation function,Hard sphere diameter,Packing fraction,Liquid metal}
+    \endentry
+    \entry{protopapas1973}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=fe6c615b6484f82defe3797edd48d992}{%
+           family={Protopapas},
+           familyi={P\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=c2ccd5a62111861f450f8e14a4cb8790}{%
+           family={Andersen},
+           familyi={A\bibinitperiod},
+           given={Hans\bibnamedelima C.},
+           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=fa4956d8352d309364f8f55eda14d53c}{%
+           family={Parlee},
+           familyi={P\bibinitperiod},
+           given={N.\bibnamedelimi A.\bibnamedelimi D.},
+           giveni={N\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{957af53e836b99b23d24bc1cd5281184}
+      \strng{fullhash}{093052e20b5b23a815b9ebc05c751538}
+      \strng{fullhashraw}{093052e20b5b23a815b9ebc05c751538}
+      \strng{bibnamehash}{957af53e836b99b23d24bc1cd5281184}
+      \strng{authorbibnamehash}{957af53e836b99b23d24bc1cd5281184}
+      \strng{authornamehash}{957af53e836b99b23d24bc1cd5281184}
+      \strng{authorfullhash}{093052e20b5b23a815b9ebc05c751538}
+      \strng{authorfullhashraw}{093052e20b5b23a815b9ebc05c751538}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0021-9606}
+      \field{journaltitle}{The Journal of Chemical Physics}
+      \field{month}{7}
+      \field{number}{1}
+      \field{title}{Theory of transport in liquid metals. I. Calculation of self-diffusion coefficients}
+      \field{volume}{59}
+      \field{year}{1973}
+      \field{pages}{15\bibrangedash 25}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1063/1.1679784
+      \endverb
+      \verb{eprint}
+      \verb https://pubs.aip.org/aip/jcp/article-pdf/59/1/15/18885547/15\_1\_online.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1063/1.1679784
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1063/1.1679784
+      \endverb
+    \endentry
+    \entry{JAKSE1996434}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=8e04227501c917247dee048ad5fddbbf}{%
+           family={Jakse},
+           familyi={J\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=d6173978547eb6b0bd4b9a3444aca679}{%
+           family={Wax},
+           familyi={W\bibinitperiod},
+           given={J.-F.},
+           giveni={J\bibinithyphendelim F\bibinitperiod}}}%
+        {{hash=2ef2d8e6e0dc6cf8d903fa183458bc25}{%
+           family={Bretonnet},
+           familyi={B\bibinitperiod},
+           given={J.-L.},
+           giveni={J\bibinithyphendelim L\bibinitperiod}}}%
+        {{hash=00143c765df7358f2f1f04721bfa64b6}{%
+           family={Pasturel},
+           familyi={P\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{fc89bc18e4e58147e618541ee18f3123}
+      \strng{fullhash}{b12f6bbd44992c12206d86fec44d1b75}
+      \strng{fullhashraw}{b12f6bbd44992c12206d86fec44d1b75}
+      \strng{bibnamehash}{fc89bc18e4e58147e618541ee18f3123}
+      \strng{authorbibnamehash}{fc89bc18e4e58147e618541ee18f3123}
+      \strng{authornamehash}{fc89bc18e4e58147e618541ee18f3123}
+      \strng{authorfullhash}{b12f6bbd44992c12206d86fec44d1b75}
+      \strng{authorfullhashraw}{b12f6bbd44992c12206d86fec44d1b75}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0022-3093}
+      \field{journaltitle}{Journal of Non-Crystalline Solids}
+      \field{title}{Structure and thermodynamics of the 3d-transition metals in the liquid state}
+      \field{volume}{205-207}
+      \field{year}{1996}
+      \field{pages}{434\bibrangedash 437}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1016/S0022-3093(96)00255-4
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0022309396002554
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0022309396002554
+      \endverb
+    \endentry
+    \entry{meyer2009Ti}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=ca4e45a53c1f37ed266497f8fa966980}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod}}}%
+        {{hash=695ba7f4627a0345ddad59c0eb4280e5}{%
+           family={Horbach},
+           familyi={H\bibinitperiod},
+           given={Jürgen},
+           giveni={J\bibinitperiod}}}%
+        {{hash=cdaf160a7b759b1126e2658908cb8388}{%
+           family={Heinen},
+           familyi={H\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod}}}%
+        {{hash=7249a11f3fca081b97c8336b0fe027a1}{%
+           family={Holland-Moritz},
+           familyi={H\bibinithyphendelim M\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+        {{hash=14cae0fab8a53c93721184a6d19a2440}{%
+           family={Unruh},
+           familyi={U\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{fc64e2774667eb3aed62c06084b263a6}
+      \strng{fullhash}{26609a0d9feda70b36e90d75748ad5d3}
+      \strng{fullhashraw}{26609a0d9feda70b36e90d75748ad5d3}
+      \strng{bibnamehash}{fc64e2774667eb3aed62c06084b263a6}
+      \strng{authorbibnamehash}{fc64e2774667eb3aed62c06084b263a6}
+      \strng{authornamehash}{fc64e2774667eb3aed62c06084b263a6}
+      \strng{authorfullhash}{26609a0d9feda70b36e90d75748ad5d3}
+      \strng{authorfullhashraw}{26609a0d9feda70b36e90d75748ad5d3}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{5}
+      \field{title}{Self Diffusion in Liquid Titanium: Quasielastic Neutron Scattering and Molecular Dynamics Simulation}
+      \field{volume}{289}
+      \field{year}{2009}
+      \field{pages}{609\bibrangedash 614}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.4028/www.scientific.net/DDF.289-292.609
+      \endverb
+    \endentry
+    \entry{meyer2019Fe}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=8e544b338c93d652a84b44044acdb4eb}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={A},
+           giveni={A\bibinitperiod}}}%
+        {{hash=cd6583db0ce57a05aff8a665b4e91887}{%
+           family={Hennig},
+           familyi={H\bibinitperiod},
+           given={L},
+           giveni={L\bibinitperiod}}}%
+        {{hash=b508a20d50c6793a3d9f0f1df6a31731}{%
+           family={Kargl},
+           familyi={K\bibinitperiod},
+           given={F},
+           giveni={F\bibinitperiod}}}%
+        {{hash=14cae0fab8a53c93721184a6d19a2440}{%
+           family={Unruh},
+           familyi={U\bibinitperiod},
+           given={T},
+           giveni={T\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing}%
+      }
+      \strng{namehash}{efd47585d1674df393ccd987c916729b}
+      \strng{fullhash}{4a15004f2acfbe058e7f23782f8a6d25}
+      \strng{fullhashraw}{4a15004f2acfbe058e7f23782f8a6d25}
+      \strng{bibnamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authorbibnamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authornamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authorfullhash}{4a15004f2acfbe058e7f23782f8a6d25}
+      \strng{authorfullhashraw}{4a15004f2acfbe058e7f23782f8a6d25}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Physics: Condensed Matter}
+      \field{month}{7}
+      \field{number}{39}
+      \field{title}{Iron self diffusion in liquid pure iron and iron-carbon alloys}
+      \field{volume}{31}
+      \field{year}{2019}
+      \field{pages}{395401}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1361-648X/ab2855
+      \endverb
+      \verb{urlraw}
+      \verb https://dx.doi.org/10.1088/1361-648X/ab2855
+      \endverb
+      \verb{url}
+      \verb https://dx.doi.org/10.1088/1361-648X/ab2855
+      \endverb
+    \endentry
+    \entry{meyer2008Ni}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=8e544b338c93d652a84b44044acdb4eb}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=75f369d1d36c9de76fc0dbac52e2c6dd}{%
+           family={Stüber},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c55cd125cf68fc4494e6c4fb806efbb2}{%
+           family={Holland-Moritz},
+           familyi={H\bibinithyphendelim M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=cdaf160a7b759b1126e2658908cb8388}{%
+           family={Heinen},
+           familyi={H\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod}}}%
+        {{hash=14cae0fab8a53c93721184a6d19a2440}{%
+           family={Unruh},
+           familyi={U\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Physical Society}%
+      }
+      \strng{namehash}{efd47585d1674df393ccd987c916729b}
+      \strng{fullhash}{c7b567ff1dcf862d149b5de182e3e7d1}
+      \strng{fullhashraw}{c7b567ff1dcf862d149b5de182e3e7d1}
+      \strng{bibnamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authorbibnamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authornamehash}{efd47585d1674df393ccd987c916729b}
+      \strng{authorfullhash}{c7b567ff1dcf862d149b5de182e3e7d1}
+      \strng{authorfullhashraw}{c7b567ff1dcf862d149b5de182e3e7d1}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issue}{9}
+      \field{journaltitle}{Phys. Rev. B}
+      \field{month}{3}
+      \field{title}{Determination of self-diffusion coefficients by quasielastic neutron scattering measurements of levitated Ni droplets}
+      \field{volume}{77}
+      \field{year}{2008}
+      \field{pages}{092201}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevB.77.092201
+      \endverb
+      \verb{urlraw}
+      \verb https://link.aps.org/doi/10.1103/PhysRevB.77.092201
+      \endverb
+      \verb{url}
+      \verb https://link.aps.org/doi/10.1103/PhysRevB.77.092201
+      \endverb
+    \endentry
+    \entry{meyer2010Cu}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=8e544b338c93d652a84b44044acdb4eb}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Physical Society}%
+      }
+      \strng{namehash}{8e544b338c93d652a84b44044acdb4eb}
+      \strng{fullhash}{8e544b338c93d652a84b44044acdb4eb}
+      \strng{fullhashraw}{8e544b338c93d652a84b44044acdb4eb}
+      \strng{bibnamehash}{8e544b338c93d652a84b44044acdb4eb}
+      \strng{authorbibnamehash}{8e544b338c93d652a84b44044acdb4eb}
+      \strng{authornamehash}{8e544b338c93d652a84b44044acdb4eb}
+      \strng{authorfullhash}{8e544b338c93d652a84b44044acdb4eb}
+      \strng{authorfullhashraw}{8e544b338c93d652a84b44044acdb4eb}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issue}{1}
+      \field{journaltitle}{Phys. Rev. B}
+      \field{month}{1}
+      \field{title}{Self-diffusion in liquid copper as seen by quasielastic neutron scattering}
+      \field{volume}{81}
+      \field{year}{2010}
+      \field{pages}{012102}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevB.81.012102
+      \endverb
+      \verb{urlraw}
+      \verb https://link.aps.org/doi/10.1103/PhysRevB.81.012102
+      \endverb
+      \verb{url}
+      \verb https://link.aps.org/doi/10.1103/PhysRevB.81.012102
+      \endverb
+    \endentry
+    \entry{YOKOYAMA2000145}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=6375167419b52a9f1ec0199cf766df5b}{%
+           family={Yokoyama},
+           familyi={Y\bibinitperiod},
+           given={Isao},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{fullhash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{fullhashraw}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{bibnamehash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{authorbibnamehash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{authornamehash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{authorfullhash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{authorfullhashraw}{6375167419b52a9f1ec0199cf766df5b}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0921-4526}
+      \field{journaltitle}{Physica B: Condensed Matter}
+      \field{number}{1}
+      \field{title}{A relationship between structural, thermodynamic, transport and surface properties of liquid metals: a hard-sphere description}
+      \field{volume}{291}
+      \field{year}{2000}
+      \field{pages}{145\bibrangedash 151}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/S0921-4526(99)01871-2
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0921452699018712
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0921452699018712
+      \endverb
+    \endentry
+    \entry{YOKOYAMA1998172}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=6375167419b52a9f1ec0199cf766df5b}{%
+           family={Yokoyama},
+           familyi={Y\bibinitperiod},
+           given={Isao},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{fullhash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{fullhashraw}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{bibnamehash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{authorbibnamehash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{authornamehash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{authorfullhash}{6375167419b52a9f1ec0199cf766df5b}
+      \strng{authorfullhashraw}{6375167419b52a9f1ec0199cf766df5b}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0921-4526}
+      \field{journaltitle}{Physica B: Condensed Matter}
+      \field{number}{3}
+      \field{title}{A relationship between excess entropy and diffusion coefficient for liquid metals near the melting point}
+      \field{volume}{254}
+      \field{year}{1998}
+      \field{pages}{172\bibrangedash 177}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/S0921-4526(98)00429-3
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0921452698004293
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0921452698004293
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
